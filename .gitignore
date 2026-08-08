@@ -1,0 +1,20 @@
+# Built packages belong on the Releases page, not in the tree.
+*.deb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Scratch files
+*.tmp
+*.bak
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Tooling
+.claude/settings.local.json
