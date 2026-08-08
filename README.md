@@ -77,6 +77,10 @@ The version number is read from `__version__` in `clickityclick.py`, so the numb
 - There is no in-app way to reset your statistics. Delete `~/.local/share/clickityclick/stats.json` and restart.
 - Achievements you already qualify for unlock quietly on first run, with no banner and no sound. This is deliberate, since the alternative is a queue of 10 notifications the moment you open the application.
 
+## Credits
+
+Built with the help of [Claude Code](https://claude.com/claude-code).
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
