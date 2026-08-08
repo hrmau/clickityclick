@@ -4,9 +4,9 @@ A desktop autoclicker for Linux that clicks the mouse at a configurable rate unt
 
 It works properly on Wayland. Most Linux autoclickers drive the pointer through X11's XTEST extension, which under Wayland either fails outright or triggers a "Remote Desktop / Allow remote interaction" portal prompt every few minutes. Clickityclick creates a virtual mouse through `/dev/uinput` instead, so its clicks arrive as ordinary kernel input events. No portal prompt, and the same code path works on X11.
 
-![The clicker screen](screenshots/clicker.png)
+![The clicker tab, showing the rate, button, delay and hotkey controls above the start button](screenshots/clicker-tab.png)
 
-![The medals screen](screenshots/medals.png)
+![The medals tab, showing the grid of 18 achievements with earned ones in colour](screenshots/medals-tab.png)
 
 ## Install
 
